@@ -6,7 +6,7 @@ We imagine two separate applications that will work together to make it easier f
 
 The catalog is an application that stores the information on local jurisdictions pollworking information. It is an API first application that stores the data and make it accessible via the API.
 
-The application will have a web interface that is built upon the API. Other can build their own interfaces (web or mobile) using the same well-documented API.
+The application will have a web interface that is built upon the API. Others can build their own interfaces (web or mobile) using the same well-documented API.
 
 The primary function of the application is to make data searchable and query it in various forms
 
