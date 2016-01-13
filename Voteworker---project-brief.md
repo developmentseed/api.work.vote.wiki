@@ -26,6 +26,3 @@ This is a strategic project for DS:
 - Creates more opportunities to work on elections. DS has two of the top people in the world on technology for elections.
 - If we do well, may set us up for more Knight Prototype grants, which is an cool vehicle.
 - Excellent comms opportunities.
-
-## Documents
-[Proposal to the Knight Foundation](https://www.dropbox.com/s/nom7vab666fhb6e/Vote.Worker.KPF.submission.trimmed.FINAL.docx?dl=0)
